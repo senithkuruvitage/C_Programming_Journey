@@ -1,0 +1,31 @@
+# Compiled binaries
+*.o
+*.obj
+*.exe
+*.out
+
+# Libraries
+*.a
+*.so
+*.dll
+
+# Build directories
+build/
+bin/
+
+# Debug files
+core
+vgcore.*
+gmon.out
+*.dSYM/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
